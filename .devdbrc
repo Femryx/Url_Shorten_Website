@@ -1,0 +1,14 @@
+[
+  {
+    "type": "sqlite",
+    "path": "d:\\Ellison\\PROJECTS\\SIDE_PROJECTS\\URL_SHORTEN\\instance\\url_shorten.db"
+  },
+  {
+    "type": "sqlite",
+    "path": "d:\\Ellison\\PROJECTS\\SIDE_PROJECTS\\URL_SHORTEN\\instance\\url_shorten_v2.db"
+  },
+  {
+    "type": "sqlite",
+    "path": "d:\\Ellison\\PROJECTS\\SIDE_PROJECTS\\URL_SHORTEN\\instance\\url_shorten_v3.db"
+  }
+]
